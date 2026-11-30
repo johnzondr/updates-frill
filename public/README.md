@@ -1,5 +1,86 @@
 # 2026 Updates
 
+## 11/30/2026
+
+**Booking Flow Settings, Rebuilt**\
+Last release, your General Settings got a cleaner layout. This round, your booking flows get the same treatment, from the list of flows down to every setting inside them.
+
+**A clearer Booking Flows list**
+
+<img src=".gitbook/assets/Pasted image 2026-11-30 07.56.53.png" alt="" height="321" width="624">
+
+All your booking flows sit on one page. You can search by name or link, see your primary flow at a glance, switch which flow is primary, show or hide a flow with the eye icon, and duplicate or delete a flow from its menu. Changes still save straight away, and if something doesn't save, you will now see a message instead of it failing quietly.\
+\
+**Every setting in its own section**
+
+<img src=".gitbook/assets/Pasted image 2026-11-30 07.57.24.png" alt="" height="321" width="624">
+
+Open a flow and you will find a menu on the left that takes you straight to the section you need:\
+• General Info \
+• Travel Time and Recommended Time Slot (shown when integrated booking is on)\
+• Payment Settings \
+• Landing Page Options \
+• Booking Form Settings \
+• Order Status Page \
+• Travel Fees \
+• Scheduling Settings
+
+Services, Packages, Custom Questions and Add On Priority each keep their own tab at the top.<br>
+
+**Easier to read, easier to save**\
+• Settings now say what they do. Options that used to read "Hide" now read "Show", for example "Show square footage" instead of "Hide square footage", and "Disable confirmation email" is now "Send confirmation email". Your existing choices are kept exactly as they were. • Related options are grouped together, and options that depend on a switch only appear when that switch is on.&#x20;
+
+• Everything saves together with one Save button, and Tonomo reminds you if you try to leave with unsaved changes.&#x20;
+
+• Some settings now have a Preview link, so you can see what they look like for your clients before turning them on.&#x20;
+
+• You can turn a flow on or off with the switch at the top of the page.<br>
+
+**Creating a new flow**\
+Click \[+ Booking Flow] to set up a new flow on the same page, then click \[Create booking flow] when you are done.
+
+A few things have moved or changed:\
+• The background color setting has moved from General Info to Landing Page Options. \
+• Cancellation and rescheduling are now simple on and off switches under Scheduling Settings. \
+• When recommended time slots are on, you now need to set a distance limit.
+
+To find it: Navigate to **\[Settings]** > **\[Booking Flows]** and click **\[Edit]** on any flow.
+
+
+
+
+
+**Native Upload Floor Plans Now Accept PDFs**\
+You can now add PDF floor plans in Direct Upload, alongside image floor plans. Your clients see each PDF on their delivery page with buttons to open it or download it, and PDFs are included when they download all their files.
+
+<img src=".gitbook/assets/Pasted image 2026-11-30 08.00.16.png" alt="" height="321" width="624">
+
+To use it: Open an order in Direct Upload and add your PDFs to the **\[Floor Plans]** section.
+
+<br>
+
+**Booking from the Chat (Beta)**\
+Booking from an AI chat can now change orders, not just create them:\
+• Reschedule an order: name the order and the new date and time, and the chat shows you the new times, the photographer's availability and any change in fees before anything is moved.\
+• Add services to an order: ask for extra services, packages or add-ons, and the chat prices them for that client and warns you about any calendar clashes before you confirm.\
+• For Dutch portals, addresses and property sizes are now looked up the same way as on your booking page, including energy labels.
+
+Nothing changes until you confirm in the chat.
+
+<figure><img src=".gitbook/assets/image (219).png" alt=""><figcaption></figcaption></figure>
+
+
+
+**Minor Enhancements & Bug Fixes**\
+• Direct Upload has a new Select all button in the bulk action bar, so you can act on every file in a section at once.\
+• If you use Titus, your clients now see fewer Pay at Close reminders while they book. The reminder still shows on the first page and at checkout.\
+• Private notes on agent profiles are easier to use on phones and with a keyboard, and empty notes can no longer be saved.\
+• Clients are no longer blocked from finishing a booking by a phone verification error.\
+• The booking page no longer shows a payment setup error when Titus is connected.\
+• Jobs set to start "Immediately after the appointment" are now created when the appointment starts, rather than when it is booked. This also stops duplicate jobs after a reschedule.\
+• The booking page loads faster, because service and package images now load as your client scrolls to them.\
+• Delivery auto-sync from Dropbox no longer gets stuck.
+
 ## 11/19/2026
 
 **A Simpler Way to Find Your Settings**\

@@ -1,5 +1,126 @@
 # 2026 Updates
 
+## 12/16/2026
+
+**Meet Tonomo Field, the App for Your Photographers**
+
+Tonomo Field puts your photographer's whole shoot day in their pocket, from the first job of the morning to handing the files over to your editors.
+
+* My day: today's jobs in order, next job first, with the time they need to leave. They can look ahead at the rest of the week too.
+* Directions: open the address in Apple Maps, Google Maps or Waze in one tap.
+* On my way: send the agent an "on my way" text with an arrival time, and an "arrived" text on check-in. The agent also gets a text when the appointment is complete.
+* Get in the door: the door code from the entry notes, hidden until tapped.
+* The brief: notes, property details and booked services in one place.
+* Golden hour: sunset and golden-hour times on twilight shoots.
+* Hand off: finish the job with a note for your editor, sent straight to the order chat.
+* Works with bad signal: jobs are saved on the phone, and updates send once the signal is back.
+
+
+
+<figure><img src=".gitbook/assets/image (221).png" alt=""><figcaption></figcaption></figure>
+
+Your photographers can download Tonomo Field from the App Store or Google Play. They sign in with a code sent to their phone or email, so there is no password to remember, and they stay signed in for 30 days.
+
+You stay in control of what each photographer sees. You can choose to hide client contact details from specific photographers. They can still send the "on my way" text, using ready-made wording.
+
+The texts to your clients use your existing text message settings, so make sure text messages are switched on for your portal.
+
+
+
+**Jobs Management (Beta) Is Now Available to Everyone**\
+Jobs Management is now in open beta for every Tonomo portal, so you can start using it straight away without requesting access. It gives your editing team one place to track every job from the moment a shoot is booked to the moment the final files are delivered.
+
+* See every job at a glance, filter by status, editor, brokerage, listing agent or tags, and group jobs by editor to balance the workload.
+* Use job templates to create jobs automatically, with a default editor and reviewer and a due date.
+* Each job page shows the editing instructions in one list for editors to tick off, the raw and edited files, and a chat for each service.
+* Escalate a job that needs attention, and deliver the final files straight from the job.
+* Contractors can use it too, and they only see their own jobs.
+
+To find it: Navigate to **\[Jobs]** in your sidebar. To set up automatic jobs, open **\[Job Templates]**.
+
+<figure><img src=".gitbook/assets/image (226).png" alt=""><figcaption></figcaption></figure>
+
+
+
+
+
+**Booking from AI Chat Is Now Open to Everyone**\
+Booking orders from an AI chat is out of beta and available on every Tonomo portal. Connect your AI assistant to Tonomo, then quote, book and manage orders just by describing what you need. Nothing changes until you confirm.
+
+<figure><img src=".gitbook/assets/image (225).png" alt=""><figcaption></figcaption></figure>
+
+**What you can do from the chat**
+
+* Book orders, reschedule them and add services, as before.&#x20;
+* Change the photographers on an appointment: swap one, add one or remove one, with or without moving the time. Fees, the invoice and calendar invites update to match.
+* Book a specific photographer even when your booking rules wouldn't normally allow it, for example outside their service area or working hours. The chat tells you which rules you are overriding and only goes ahead when you say yes, and the order's chat keeps a note of it.&#x20;
+* Recommended time slots are marked in the chat, and booking one gives you the same travel fee waiver as on your booking page.&#x20;
+* Ask about your orders in more detail, for example "show me this week's orders with a 3D tour and the total for each". Order lists now include services and invoice totals.
+* Read-only connections can now look up your booking flows, time blocks and photographers, without being able to change anything.
+
+**Your clients can book from the chat too**\
+Agents can connect their own AI assistant and book with you, following exactly the same rules as your booking page. They see their own orders and prices, and booking flows that take a payment at booking send them to your booking page to finish.
+
+<img src=".gitbook/assets/Pasted image 2026-12-16 07.37.21.png" alt="" height="521" width="545">
+
+To get started: Add Tonomo as a connected app in your AI assistant, then approve the connection when Tonomo asks. You can see and remove your connections at any time under **\[Connected apps]** in your profile.
+
+
+
+
+
+**Services and Packages, Redesigned**\
+Your Services and Packages pages get the same cleaner layout as the rest of your settings.
+
+**Find things faster**\
+Both lists now have search and filters, and a badge shows any service that is missing information. You can sort services and packages into groups, so a long list stays easy to manage. Groups are only for your team. Your clients and your booking flows never see them.
+
+<img src=".gitbook/assets/Pasted image 2026-12-16 07.38.41.png" alt="" height="323" width="624">
+
+**Edit in one place**\
+Open a service or package and its details are split into tabs, with all its pricing in one Pricing card. Changes save together with one Save button.\
+\
+**Booking flow tabs, tidied up**\
+In each booking flow, you can now drag Custom Questions into order and make a question required with a simple switch. The Add On Priority tab shows each add-on's type and price.<br>
+
+To find it: Navigate to **\[Settings]** > **\[Services]** or **\[Settings]** > **\[Packages]**. To manage groups, click **\[Manage Groups]**.
+
+<img src=".gitbook/assets/Pasted image 2026-12-16 07.39.42.png" alt="" height="321" width="624">
+
+
+
+\
+**A New Coupon Type: Special Price on Selected Items**\
+You can now create a coupon that sets a special price on the exact services, packages and add-ons you choose, instead of a single discount across the whole order.
+
+Pick your items, and Tonomo fills in their current prices, including prices that vary by property size or option. Change any price you like, and click \[Update all to current prices] if your regular prices change later. When a client enters the code at checkout, each item on the coupon is charged at its special price, or its regular price if that is lower. Travel fees and other fees stay the same.
+
+You can also add the coupon to an existing order from the invoice editor.
+
+To set this up: Navigate to **\[Settings]** > **\[Coupons]**, create a coupon and choose Special price on selected items as the coupon type.
+
+<img src=".gitbook/assets/Pasted image 2026-12-16 07.42.29.png" alt="" height="321" width="624">
+
+
+
+
+
+**Minor Enhancements & Bug Fixes**
+
+* Booking pages now switch text to black automatically when your background is too light for white text, and you can now choose white as your booking page background or header color.&#x20;
+* Job templates have a new due date option, "X hours after appointment starts", so jobs can be due a set number of hours after the shoot begins.&#x20;
+* Files added through Direct Upload now show in your Tonomo mobile app, including photos, videos, floor plans, tours and other files.&#x20;
+* MLS-size photo downloads from Direct Upload now follow each brokerage's MLS image resolution setting.&#x20;
+* The same coupon can no longer be added twice to an invoice.&#x20;
+* The email template preview now shows the subject, CC and BCC as plain text.&#x20;
+* Booking settings and the Booking Flows list work better with a keyboard, with screen readers and on phones.&#x20;
+* The customer preview link now shows watermarked photos on unpaid, locked orders, the same as the delivery page.
+* Gemini can now connect to Tonomo.&#x20;
+
+
+
+
+
 ## 11/30/2026
 
 **Booking Flow Settings, Rebuilt**\
@@ -80,6 +201,10 @@ Nothing changes until you confirm in the chat.
 • Jobs set to start "Immediately after the appointment" are now created when the appointment starts, rather than when it is booked. This also stops duplicate jobs after a reschedule.\
 • The booking page loads faster, because service and package images now load as your client scrolls to them.\
 • Delivery auto-sync from Dropbox no longer gets stuck.
+
+
+
+
 
 ## 11/19/2026
 
